@@ -4,3 +4,9 @@ install-windows.ps1.bak
 .DS_Store
 Thumbs.db
 i.ps1
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+*.log

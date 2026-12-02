@@ -101,3 +101,25 @@ is the proof the transformation ran.
 The transformer and dictionaries are OpenCC (Apache-2.0) data packaged by
 `truelife2/opencode-hex3-transformer-s2tw`. Keep `NOTICE.md` and the Apache-2.0
 license text when redistributing.
+
+---
+
+## 本機專案與 Antigravity 2 工作規範
+
+### 專案資訊
+- **專案名稱**：`hex-zh-hant`
+- **專案用途**：讓 Hex（Anomaly 本機語音聽寫工具）在 Windows / macOS 上完成安裝，並透過 OpenCC `s2tw` / `s2twp` 自訂轉換器將聽寫輸出自動轉為台灣繁體中文與台灣用語。
+- **主要工作目錄**：`/Users/tunyuan/anti/hex-zh-hant`
+- **公開 GitHub Repo**：`https://github.com/asc103138/hex-zh-hant`（Fork / 衍生自 `mathruffian-dot/hex-zh-hant`，保留 Apache-2.0 授權與 `NOTICE.md`）
+
+### Obsidian 關聯筆記
+- **Vault 路徑**：`/Users/tunyuan/Documents/ObsidianVault`
+- **專案駕駛艙**：`/Users/tunyuan/Documents/ObsidianVault/創作庫/hex-zh-hant專案駕駛艙.md`
+
+### 工作與安全規則
+- 回應與文件更新使用繁體中文（台灣）。
+- 開工時讀本檔、讀 Obsidian 駕駛艙、檢查 Git 狀態；未經確認不自動 pull / commit / push。
+- 收工時更新 Obsidian 駕駛艙，檢查 `git diff` 後僅精準 stage 本次相關檔案，禁止無差別 `git add .`。
+- 絕不 commit API Key、Token、密碼、個人隱私資料或本機 `settings.json` 備份。
+- **全域教材審查規範**：凡涉及生成考卷、學習單、教學簡報或教材，必須嚴格落實三階審查（第一階課綱版本門檻、第二階 CLT 與退回確認、第三階迷思診斷），通過自我檢測並隨附審查報告後始得輸出交付。
+
